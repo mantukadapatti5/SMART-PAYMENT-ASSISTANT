@@ -1,0 +1,6 @@
+id,user_id,date,description,amount,category
+tx1,user_1,2025-12-01,Netflix subscription,12.99,entertainment
+tx2,user_1,2025-12-02,Starbucks coffee,4.75,food
+tx3,user_1,2025-11-01,Spotify monthly,9.99,entertainment
+tx4,user_1,2025-12-05,Electricity bill,65.00,utilities
+tx5,user_1,2025-12-06,Uber ride,18.40,transport

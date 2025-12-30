@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Smart Payment Assistant — UI</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <header><h1>Smart Payment Assistant</h1></header>
+  <main>
+    <section>
+      <h2>Detect Recurring</h2>
+      <p>Paste transactions JSON (array of objects) and click detect.</p>
+      <textarea id="tx-input" placeholder='[ {"id":"1","user_id":"u1","date":"2025-01-01","description":"Gym","amount":29.99} ]'></textarea>
+      <button id="detect-btn">Detect Recurring</button>
+      <pre id="detect-output"></pre>
+    </section>
+
+    <section>
+      <h2>One-Click Pay</h2>
+      <input id="pay-id" placeholder="transaction id" />
+      <button id="pay-btn">Mark Paid</button>
+      <pre id="pay-output"></pre>
+    </section>
+
+    <section>
+      <h2>Spend Analysis & Recommendations</h2>
+      <input id="user-id" placeholder="user id" />
+      <button id="analysis-btn">Analyze Spend</button>
+      <button id="recs-btn">Get Recommendations</button>
+      <pre id="analysis-output"></pre>
+    </section>
+  </main>
+  <footer>Runs against the local API endpoints.</footer>
+  <script src="/static/main.js"></script>
+</body>
+</html>
